@@ -1,0 +1,32 @@
+{
+  "titulo": "Por qué se te arrugan los dedos en el agua",
+  "estilo": "animado",
+  "motor": "tres",
+  "salida": "dedos_arrugados_3d",
+  "velocidad": 1.08,
+  "musica": "curiosa",
+  "subY": 1400,
+  "agrupar": true,
+  "voz": {
+    "modelo": "gemini-3.8-flash-lite-tts",
+    "nombre": "Achird",
+    "estilo": "warm and enthusiastic, clear full voice, playful curiosity storytelling, young Mexican Spanish speaker"
+  },
+  "voces": {
+    "cerebro": { "nombre": "Puck", "estilo": "comic bossy control room commander shouting an urgent order, loud clear full voice, Mexican Spanish" }
+  },
+  "escenas": [
+    { "imagen": "gancho", "pausa": 0.15, "sfx": [{ "n": "gota", "t": 0, "vol": 0.7 }, { "n": "golpe", "t": 0.1 }], "texto": "¡Tus dedos no se arrugan porque absorban agua!" },
+    { "imagen": "esponja", "sfx": [{ "n": "silbido", "t": 0, "vol": 0.4 }, { "n": "error", "t": 1.5, "vol": 0.5 }, { "n": "golpe", "t": 1.5, "vol": 0.9 }], "texto": "Te dijeron que se inflan como esponja. Pues no." },
+    { "imagen": "hospital", "sfx": [{ "n": "campana", "t": 0, "vol": 0.25 }], "texto": "Hace casi un siglo, unos médicos notaron algo rarísimo en pacientes con un nervio dañado." },
+    { "imagen": "mitad", "pausa": 0.4, "sfx": [{ "n": "gota", "t": 0.2, "vol": 0.7 }, { "n": "ding", "t": -1.4, "vol": 0.4 }], "texto": "Metían la mano al agua... ¡y esos dedos se quedaban lisos!" },
+    { "imagen": "orden", "sfx": [{ "n": "subida", "t": -2.2, "vol": 0.4 }], "texto": "O sea, no lo hace el agua. ¡Lo ordena tu sistema nervioso!" },
+    { "imagen": "cerebro", "voz": "cerebro", "pausa": 0.3, "sfx": [{ "n": "alarma", "t": 0, "vol": 0.3 }, { "n": "golpe", "t": -0.7, "vol": 1 }], "texto": "¡Atención! ¡Dedos mojados! ¡Activen las arrugas!" },
+    { "imagen": "dentro", "sfx": [{ "n": "latido", "t": 0, "vol": 0.6 }, { "n": "silbido", "t": 1.6, "vol": 0.4 }], "texto": "Tus vasos sanguíneos se aprietan, la yema se encoge por dentro y la piel se hunde." },
+    { "imagen": "llanta", "sfx": [{ "n": "lluvia", "t": 0, "vol": 0.5 }, { "n": "silbido", "t": 0.2, "vol": 0.5 }], "texto": "¿Para qué? Quizá para agarrar mejor, como una llanta bajo la lluvia." },
+    { "imagen": "canicas", "sfx": [{ "n": "clics", "t": 0.3, "vol": 0.3 }, { "n": "ding", "t": -1.5, "vol": 0.5 }], "texto": "En un experimento, con dedos arrugados movieron canicas mojadas doce por ciento más rápido." },
+    { "imagen": "debate", "sfx": [{ "n": "error", "t": 0.9, "vol": 0.35 }], "texto": "Pero otro estudio no vio ninguna ventaja. ¡El misterio sigue abierto!" },
+    { "imagen": "pasita", "sfx": [{ "n": "pop", "t": 0.3, "vol": 0.6 }], "texto": "Así que cuando salgas hecho pasita, tranquilo: no te estás haciendo viejo." },
+    { "imagen": "final", "pausa": 0.5, "sfx": [{ "n": "pop", "t": 0.1, "vol": 0.6 }, { "n": "ding", "t": -1.2, "vol": 0.5 }], "texto": "Tu cuerpo te está poniendo llantas. Y eso... ¡nadie te lo contó!" }
+  ]
+}
