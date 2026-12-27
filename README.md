@@ -50,3 +50,7 @@ Para usar voces, copia `.env.example` como `.env` y pega ahí tu llave de Google
 ## Origen
 
 Nació para el canal **Nadie Te Contó**, de historia, datos curiosos y miedo.
+
+## Licencia
+
+[MIT](LICENSE): puedes usarlo, modificarlo y compartirlo si conservas el aviso de autoría.

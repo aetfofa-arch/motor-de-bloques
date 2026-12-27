@@ -2,6 +2,7 @@
   "name": "motor-de-bloques",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "scripts": { "prueba": "node montar.js dedos --sin-voz" },
   "engines": { "node": ">=22" }
 }
